@@ -20,13 +20,6 @@ We use the FTDImodule to upload the code to the micro controller atmega 328 p
 -switches
 -l2983D
 -Atmega328p
-## PCB Layout
-Image of PCB layout
 
-![Schematic](https://drive.google.com/open?id=1cCs2TS7z-KoL4K41zVoNNcwXA4jTHhmC)
-## Finished PCB!
-![Schematic](https://drive.google.com/open?id=1cCs2TS7z-KoL4K41zVoNNcwXA4jTHhmC)
-Image of PCB
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
 
 ## References/Support links
