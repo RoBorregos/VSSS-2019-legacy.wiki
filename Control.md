@@ -13,7 +13,7 @@ This is the function which is going to be called in the main application and the
 
 It consists of 4 main parts:
 
-### 1.-Calculating the goal angle
+### 1.- Calculating the goal angle
 
 With this type of formula, to get to B position we must input a certain angle that can be translated as the _way _or _direction _you want to get to B. So the strategy part could take care of this but in case it doesn't we have a segment where we calculate the shortest path from A - B and create and angle using math tangent.
 
