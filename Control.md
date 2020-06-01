@@ -7,7 +7,7 @@ The fundamentals of the formulas and calculations were taken from George Holmes,
 
 For the constructor its important to notice that we need to send as an argument the ally team `allies` because all the information of each robot will be revelant for the calculations.
 
-## move(id, rightVelocity, leftVelocity)
+## Move(id, rightVelocity, leftVelocity)
 
 This is the function which is going to be called in the main application and the most important of this section. It recieves as an argument the id of the robot and returns the right and left velocities as **reference**.
 
@@ -32,7 +32,7 @@ If you haven't hear from it here is a quick [introduction](http://ctms.engin.umi
 With **v** and **w** we now can calculate the speed desired for each motor. Due to the nature of the formulas and the management of values, both results can be negative or positive. Meaning one direction or another.
 
 ### 4.- ID and mapping
-This is the part which needs more testing. Since the values of rightV and leftV could vary a lot we are trying an Integrative-Derivative control for this two velocites. Also for arduino the only "speed" available is an analog value from 0-255 we need to do mapping of the values.
+This is the part which needs more testing. Since the values of rightV and leftV could vary a lot we are trying an Integrative-Derivative control for this two velocites. Both Integrative and Derivate were tested taking into consideration the distance between the current and the goal position. Also for arduino the only "speed" available is an analog value from 0-255 we need to do mapping of the values.
 
 # Considerations
 
