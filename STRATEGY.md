@@ -33,6 +33,6 @@ We used functions such as the angle between three points, calculating the distan
 # To-do
 One of the main things that need to be done, is to consider the position of the enemy robots for our strategy as this can benefit us, and make a better strategy to score.
 
-Furthermore, we need to add some corrections to the switch between the attacker and the defender, as if they are both to close, and the ball is moving it can cause a constant switching.
+Furthermore, we need to add some corrections to the switch between the attacker and the defender, as if they are both to close, and the ball is moving it can cause constant switching.
 
 
