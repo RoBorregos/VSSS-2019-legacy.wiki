@@ -10,6 +10,15 @@ The goalkeeper will always be the same robot as the beginning, but the defender 
 ## Goalkeeper
 The goalkeeper is defined from the beginning of the match, and it will always stay on the goal. It will also follow the ball horizontally until the edges of the goal, but will not move forward. Its main function is that the ball does not enter our goal. 
 
+```c++
+ void portero(State &state)
+  {
+    x = state.teamYellow[id].x;
+    y = state.teamYellow[id].y;
+    x_dest = 160;
+    y_dest = (state.ball.y < 46) ? 46 : (state.ball.y > 84) ? 84 : state.ball.y;
+  }
+```
 ##  Defender
 The defender will stay closer to the goal trying to help the goalkeeper. The defender will follow the ball, but it will stay behind the attacker, in order to be able to defend in case the enemy team has the ball and is attacking.
 
