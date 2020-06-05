@@ -27,7 +27,7 @@ The next step would be to use the some formulas considering the difference betwe
 
 If you haven't hear from it here is a quick [introduction](http://ctms.engin.umich.edu/CTMS/index.php?example=Introduction&section=ControlPID) to it.
 
-![Visual representation of the formulas](https://ibb.co/Cbcn3dD)
+![Visual representation of the formulas. Vc(1) = v and Vc(2) = w](https://github.com/RoBorregos/VSSS_2019/blob/master/images/getspeeds.png)
 ### 3.- Get RIGHT and LEFT Velocities
 
 With **v** and **w** we now can calculate the speed desired for each motor. Due to the nature of the formulas and the management of values, both results can be negative or positive. Meaning one direction or another.
